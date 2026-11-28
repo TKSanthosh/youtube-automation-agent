@@ -1,23 +1,24 @@
 {
-  "updated_at": "2026-11-27T22:44:53.464Z",
+  "updated_at": "2026-11-28T21:47:34.534Z",
   "has_suggestion": true,
   "suggestion": {
-    "id": "sugg_1795819492639_1bg5sp",
-    "topic": "Python GIL Explained: Why Multi-Threading Lies to You",
-    "category": "Python",
+    "id": "sugg_1795902454528_s8uxg",
+    "topic": "Heartbleed Explained: The Missing Bounds Check That Leaked the Internet",
+    "category": "CS Lore",
     "target_length": "short",
-    "rationale": "Python developers constantly hit CPU-bound performance bottlenecks and are mystified why adding threads doesn't speed up execution. Explaining the Global Interpreter Lock satisfies massive active search volume.",
-    "search_evidence": "python gil explained",
+    "rationale": "Anatomy of the OpenSSL vulnerability: how an unchecked 64KB length field leaked TLS private keys across the web.",
+    "search_evidence": "heartbleed openssl vulnerability explained buffer overread",
     "educational_visuals": [
-      "Architecture diagrams",
-      "Code execution visualization"
+      "Memory bounds check",
+      "Heartbeat packet topology",
+      "Hex dump inspection"
     ],
-    "hook_angle": "Your multi-threaded Python code is secretly running on a single CPU core—here is why the GIL is lying to you.",
-    "channel_affinity_score": 100,
-    "trend_score": 95,
-    "priority_score": 98,
+    "hook_angle": "In 2014, a single missing if statement in OpenSSL leaked the passwords, private keys, and emails of half the internet.",
+    "channel_affinity_score": 85,
+    "trend_score": 99,
+    "priority_score": 99,
     "status": "pending",
-    "created_at": "2026-11-27T22:44:52.639Z",
+    "created_at": "2026-11-28T21:47:34.528Z",
     "used_at": null
   }
 }
