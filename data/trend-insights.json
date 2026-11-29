@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T21:47:34.534Z",
-  "total_trends": 43,
+  "updated_at": "2026-11-29T21:48:29.902Z",
+  "total_trends": 44,
   "channel_engagement": {
     "totalVideosAnalyzed": 0,
     "liveYouTubeSynced": false,
@@ -110,33 +110,7 @@
   },
   "trends": [
     {
-      "id": "trend_1795902447291_oqgsfn",
-      "keyword": "Replit used legal threats to kill my open-source project",
-      "category": "General Tech",
-      "search_query": "Replit used legal threats to kill my open-source project",
-      "search_volume_indicator": "surging",
-      "trend_source": "hackernews",
-      "metadata": {
-        "points": 4022,
-        "url": "https://intuitiveexplanations.com/tech/replit/"
-      },
-      "discovered_at": "2026-11-28T21:47:27.291Z"
-    },
-    {
-      "id": "trend_1795902447290_6x4xzj",
-      "keyword": "Google’s copying of the Java SE API was fair use [pdf]",
-      "category": "AI/ML",
-      "search_query": "Google’s copying of the Java SE API was fair use [pdf]",
-      "search_volume_indicator": "surging",
-      "trend_source": "hackernews",
-      "metadata": {
-        "points": 4103,
-        "url": "https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf"
-      },
-      "discovered_at": "2026-11-28T21:47:27.290Z"
-    },
-    {
-      "id": "trend_1795902447290_eobimh",
+      "id": "trend_1795988902868_mjw90g",
       "keyword": "GPT-4",
       "category": "AI/ML",
       "search_query": "GPT-4",
@@ -146,10 +120,10 @@
         "points": 4091,
         "url": "https://openai.com/research/gpt-4"
       },
-      "discovered_at": "2026-11-28T21:47:27.290Z"
+      "discovered_at": "2026-11-29T21:48:22.868Z"
     },
     {
-      "id": "trend_1795902447290_8pfrjr",
+      "id": "trend_1795988902868_k06k1w",
       "keyword": "Jensen Huang resigns",
       "category": "General Tech",
       "search_query": "Jensen Huang resigns",
@@ -159,36 +133,23 @@
         "points": 4060,
         "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f"
       },
-      "discovered_at": "2026-11-28T21:47:27.290Z"
+      "discovered_at": "2026-11-29T21:48:22.868Z"
     },
     {
-      "id": "trend_1795902447289_rhx1ec",
-      "keyword": "YouTube-dl has received a DMCA takedown from RIAA",
+      "id": "trend_1795988902868_2ttzv",
+      "keyword": "Replit used legal threats to kill my open-source project",
       "category": "General Tech",
-      "search_query": "YouTube-dl has received a DMCA takedown from RIAA",
+      "search_query": "Replit used legal threats to kill my open-source project",
       "search_volume_indicator": "surging",
       "trend_source": "hackernews",
       "metadata": {
-        "points": 4240,
-        "url": "https://github.com/github/dmca/blob/master/2020/10/2020-10-23-RIAA.md"
+        "points": 4022,
+        "url": "https://intuitiveexplanations.com/tech/replit/"
       },
-      "discovered_at": "2026-11-28T21:47:27.289Z"
+      "discovered_at": "2026-11-29T21:48:22.868Z"
     },
     {
-      "id": "trend_1795902447289_8tgu3o",
-      "keyword": "Don't post generated/AI-edited comments. HN is for conversation between humans",
-      "category": "AI/ML",
-      "search_query": "Don't post generated/AI-edited comments. HN is for conversation between humans",
-      "search_volume_indicator": "surging",
-      "trend_source": "hackernews",
-      "metadata": {
-        "points": 4229,
-        "url": "https://news.ycombinator.com/newsguidelines.html#generated"
-      },
-      "discovered_at": "2026-11-28T21:47:27.289Z"
-    },
-    {
-      "id": "trend_1795902447289_fqaycb",
+      "id": "trend_1795988902867_i6gq7i",
       "keyword": "Reflecting on one very, very strange year at Uber",
       "category": "General Tech",
       "search_query": "Reflecting on one very, very strange year at Uber",
@@ -198,36 +159,23 @@
         "points": 4107,
         "url": "https://www.susanjfowler.com/blog/2017/2/19/reflecting-on-one-very-strange-year-at-uber"
       },
-      "discovered_at": "2026-11-28T21:47:27.289Z"
+      "discovered_at": "2026-11-29T21:48:22.867Z"
     },
     {
-      "id": "trend_1795902447288_vq5kw9",
-      "keyword": "CrowdStrike Update: Windows Bluescreen and Boot Loops",
-      "category": "General Tech",
-      "search_query": "CrowdStrike Update: Windows Bluescreen and Boot Loops",
+      "id": "trend_1795988902867_uvm5iv",
+      "keyword": "Google’s copying of the Java SE API was fair use [pdf]",
+      "category": "AI/ML",
+      "search_query": "Google’s copying of the Java SE API was fair use [pdf]",
       "search_volume_indicator": "surging",
       "trend_source": "hackernews",
       "metadata": {
-        "points": 4489,
-        "url": "https://old.reddit.com/r/crowdstrike/comments/1e6vmkf/bsod_error_in_latest_crowdstrike_update/"
+        "points": 4103,
+        "url": "https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf"
       },
-      "discovered_at": "2026-11-28T21:47:27.288Z"
+      "discovered_at": "2026-11-29T21:48:22.867Z"
     },
     {
-      "id": "trend_1795902447288_e7gzn",
-      "keyword": "Steve Jobs has passed away.",
-      "category": "General Tech",
-      "search_query": "Steve Jobs has passed away.",
-      "search_volume_indicator": "surging",
-      "trend_source": "hackernews",
-      "metadata": {
-        "points": 4338,
-        "url": "http://www.apple.com/stevejobs/"
-      },
-      "discovered_at": "2026-11-28T21:47:27.288Z"
-    },
-    {
-      "id": "trend_1795902447288_49s8v",
+      "id": "trend_1795988902865_aird5w",
       "keyword": "Bram Moolenaar has died",
       "category": "General Tech",
       "search_query": "Bram Moolenaar has died",
@@ -237,10 +185,10 @@
         "points": 4310,
         "url": "https://groups.google.com/g/vim_announce/c/tWahca9zkt4"
       },
-      "discovered_at": "2026-11-28T21:47:27.288Z"
+      "discovered_at": "2026-11-29T21:48:22.866Z"
     },
     {
-      "id": "trend_1795902447288_z4qekr",
+      "id": "trend_1795988902866_3ipj6",
       "keyword": "Mechanical Watch",
       "category": "General Tech",
       "search_query": "Mechanical Watch",
@@ -250,49 +198,36 @@
         "points": 4298,
         "url": "https://ciechanow.ski/mechanical-watch/"
       },
-      "discovered_at": "2026-11-28T21:47:27.288Z"
+      "discovered_at": "2026-11-29T21:48:22.866Z"
     },
     {
-      "id": "trend_1795902447287_onsrv",
-      "keyword": "Stephen Hawking has died",
+      "id": "trend_1795988902866_j18y9i",
+      "keyword": "YouTube-dl has received a DMCA takedown from RIAA",
       "category": "General Tech",
-      "search_query": "Stephen Hawking has died",
+      "search_query": "YouTube-dl has received a DMCA takedown from RIAA",
       "search_volume_indicator": "surging",
       "trend_source": "hackernews",
       "metadata": {
-        "points": 6015,
-        "url": "http://www.bbc.com/news/uk-43396008"
+        "points": 4240,
+        "url": "https://github.com/github/dmca/blob/master/2020/10/2020-10-23-RIAA.md"
       },
-      "discovered_at": "2026-11-28T21:47:27.287Z"
+      "discovered_at": "2026-11-29T21:48:22.866Z"
     },
     {
-      "id": "trend_1795902447287_tgg2d",
-      "keyword": "A Message to Our Customers",
-      "category": "General Tech",
-      "search_query": "A Message to Our Customers",
-      "search_volume_indicator": "surging",
-      "trend_source": "hackernews",
-      "metadata": {
-        "points": 5771,
-        "url": "http://www.apple.com/customer-letter/"
-      },
-      "discovered_at": "2026-11-28T21:47:27.287Z"
-    },
-    {
-      "id": "trend_1795902447287_5r2lv",
-      "keyword": "OpenAI's board has fired Sam Altman",
+      "id": "trend_1795988902866_beo21",
+      "keyword": "Don't post generated/AI-edited comments. HN is for conversation between humans",
       "category": "AI/ML",
-      "search_query": "OpenAI's board has fired Sam Altman",
+      "search_query": "Don't post generated/AI-edited comments. HN is for conversation between humans",
       "search_volume_indicator": "surging",
       "trend_source": "hackernews",
       "metadata": {
-        "points": 5710,
-        "url": "https://openai.com/blog/openai-announces-leadership-transition"
+        "points": 4229,
+        "url": "https://news.ycombinator.com/newsguidelines.html#generated"
       },
-      "discovered_at": "2026-11-28T21:47:27.287Z"
+      "discovered_at": "2026-11-29T21:48:22.866Z"
     },
     {
-      "id": "trend_1795902447287_vslla6",
+      "id": "trend_1795988902865_1mw5b",
       "keyword": "Backdoor in upstream xz/liblzma leading to SSH server compromise",
       "category": "General Tech",
       "search_query": "Backdoor in upstream xz/liblzma leading to SSH server compromise",
@@ -302,22 +237,75 @@
         "points": 4549,
         "url": "https://www.openwall.com/lists/oss-security/2024/03/29/4"
       },
-      "discovered_at": "2026-11-28T21:47:27.287Z"
+      "discovered_at": "2026-11-29T21:48:22.865Z"
     },
     {
-      "id": "trend_1795902447286_ayz1w",
-      "keyword": "kubernetes pod troubleshooting",
-      "category": "Kubernetes",
-      "search_query": "kubernetes pod troubleshooting",
-      "search_volume_indicator": "high",
-      "trend_source": "youtube_search_suggest",
+      "id": "trend_1795988902865_v02gb",
+      "keyword": "CrowdStrike Update: Windows Bluescreen and Boot Loops",
+      "category": "General Tech",
+      "search_query": "CrowdStrike Update: Windows Bluescreen and Boot Loops",
+      "search_volume_indicator": "surging",
+      "trend_source": "hackernews",
       "metadata": {
-        "stem": "kubernetes pod lifecycle probes"
+        "points": 4489,
+        "url": "https://old.reddit.com/r/crowdstrike/comments/1e6vmkf/bsod_error_in_latest_crowdstrike_update/"
       },
-      "discovered_at": "2026-11-28T21:47:27.286Z"
+      "discovered_at": "2026-11-29T21:48:22.865Z"
     },
     {
-      "id": "trend_1795902447286_h8vj4n",
+      "id": "trend_1795988902865_7watls",
+      "keyword": "Steve Jobs has passed away.",
+      "category": "General Tech",
+      "search_query": "Steve Jobs has passed away.",
+      "search_volume_indicator": "surging",
+      "trend_source": "hackernews",
+      "metadata": {
+        "points": 4338,
+        "url": "http://www.apple.com/stevejobs/"
+      },
+      "discovered_at": "2026-11-29T21:48:22.865Z"
+    },
+    {
+      "id": "trend_1795988902864_wdnqcq",
+      "keyword": "Stephen Hawking has died",
+      "category": "General Tech",
+      "search_query": "Stephen Hawking has died",
+      "search_volume_indicator": "surging",
+      "trend_source": "hackernews",
+      "metadata": {
+        "points": 6015,
+        "url": "http://www.bbc.com/news/uk-43396008"
+      },
+      "discovered_at": "2026-11-29T21:48:22.864Z"
+    },
+    {
+      "id": "trend_1795988902864_ev53b9",
+      "keyword": "A Message to Our Customers",
+      "category": "General Tech",
+      "search_query": "A Message to Our Customers",
+      "search_volume_indicator": "surging",
+      "trend_source": "hackernews",
+      "metadata": {
+        "points": 5771,
+        "url": "http://www.apple.com/customer-letter/"
+      },
+      "discovered_at": "2026-11-29T21:48:22.864Z"
+    },
+    {
+      "id": "trend_1795988902864_t5sm91",
+      "keyword": "OpenAI's board has fired Sam Altman",
+      "category": "AI/ML",
+      "search_query": "OpenAI's board has fired Sam Altman",
+      "search_volume_indicator": "surging",
+      "trend_source": "hackernews",
+      "metadata": {
+        "points": 5710,
+        "url": "https://openai.com/blog/openai-announces-leadership-transition"
+      },
+      "discovered_at": "2026-11-29T21:48:22.864Z"
+    },
+    {
+      "id": "trend_1795988902863_l5egd",
       "keyword": "consistent hashing system design interview",
       "category": "System Design",
       "search_query": "consistent hashing system design interview",
@@ -326,10 +314,10 @@
       "metadata": {
         "stem": "consistent hashing system design interview"
       },
-      "discovered_at": "2026-11-28T21:47:27.286Z"
+      "discovered_at": "2026-11-29T21:48:22.863Z"
     },
     {
-      "id": "trend_1795902447286_v431q",
+      "id": "trend_1795988902863_t1dbuo",
       "keyword": "consistent hashing system design",
       "category": "System Design",
       "search_query": "consistent hashing system design",
@@ -338,10 +326,10 @@
       "metadata": {
         "stem": "consistent hashing system design interview"
       },
-      "discovered_at": "2026-11-28T21:47:27.286Z"
+      "discovered_at": "2026-11-29T21:48:22.863Z"
     },
     {
-      "id": "trend_1795902447286_n4onjf",
+      "id": "trend_1795988902863_0k4okl",
       "keyword": "consistent hashing gaurav sen",
       "category": "System Design",
       "search_query": "consistent hashing gaurav sen",
@@ -350,22 +338,10 @@
       "metadata": {
         "stem": "consistent hashing system design interview"
       },
-      "discovered_at": "2026-11-28T21:47:27.286Z"
+      "discovered_at": "2026-11-29T21:48:22.863Z"
     },
     {
-      "id": "trend_1795902447285_qorwji",
-      "keyword": "circuit breaker design pattern in microservices in hindi",
-      "category": "System Design",
-      "search_query": "circuit breaker design pattern in microservices in hindi",
-      "search_volume_indicator": "high",
-      "trend_source": "youtube_search_suggest",
-      "metadata": {
-        "stem": "circuit breaker pattern microservices"
-      },
-      "discovered_at": "2026-11-28T21:47:27.285Z"
-    },
-    {
-      "id": "trend_1795902447285_95gcfb",
+      "id": "trend_1795988902862_ao0c4v",
       "keyword": "docker multi-stage builds",
       "category": "Docker",
       "search_query": "docker multi-stage builds",
@@ -374,10 +350,10 @@
       "metadata": {
         "stem": "docker multi stage build optimization"
       },
-      "discovered_at": "2026-11-28T21:47:27.285Z"
+      "discovered_at": "2026-11-29T21:48:22.862Z"
     },
     {
-      "id": "trend_1795902447285_66huhj",
+      "id": "trend_1795988902862_jnovko",
       "keyword": "kubernetes pod lifecycle",
       "category": "Kubernetes",
       "search_query": "kubernetes pod lifecycle",
@@ -386,34 +362,22 @@
       "metadata": {
         "stem": "kubernetes pod lifecycle probes"
       },
-      "discovered_at": "2026-11-28T21:47:27.285Z"
+      "discovered_at": "2026-11-29T21:48:22.862Z"
     },
     {
-      "id": "trend_1795902447284_q046i8",
-      "keyword": "circuit breaker pattern microservices spring boot",
-      "category": "System Design",
-      "search_query": "circuit breaker pattern microservices spring boot",
+      "id": "trend_1795988902862_isg3t",
+      "keyword": "kubernetes pod troubleshooting",
+      "category": "Kubernetes",
+      "search_query": "kubernetes pod troubleshooting",
       "search_volume_indicator": "high",
       "trend_source": "youtube_search_suggest",
       "metadata": {
-        "stem": "circuit breaker pattern microservices"
+        "stem": "kubernetes pod lifecycle probes"
       },
-      "discovered_at": "2026-11-28T21:47:27.284Z"
+      "discovered_at": "2026-11-29T21:48:22.862Z"
     },
     {
-      "id": "trend_1795902447284_0edtk6h",
-      "keyword": "circuit breaker pattern microservices",
-      "category": "System Design",
-      "search_query": "circuit breaker pattern microservices",
-      "search_volume_indicator": "high",
-      "trend_source": "youtube_search_suggest",
-      "metadata": {
-        "stem": "circuit breaker pattern microservices"
-      },
-      "discovered_at": "2026-11-28T21:47:27.284Z"
-    },
-    {
-      "id": "trend_1795902447284_d1kiwe",
+      "id": "trend_1795988902861_bci7yf",
       "keyword": "circuit breaker design pattern in microservices",
       "category": "System Design",
       "search_query": "circuit breaker design pattern in microservices",
@@ -422,10 +386,10 @@
       "metadata": {
         "stem": "circuit breaker pattern microservices"
       },
-      "discovered_at": "2026-11-28T21:47:27.284Z"
+      "discovered_at": "2026-11-29T21:48:22.861Z"
     },
     {
-      "id": "trend_1795902447284_elhbl",
+      "id": "trend_1795988902861_i8yeai",
       "keyword": "circuit breaker design pattern in microservices c#",
       "category": "System Design",
       "search_query": "circuit breaker design pattern in microservices c#",
@@ -434,34 +398,22 @@
       "metadata": {
         "stem": "circuit breaker pattern microservices"
       },
-      "discovered_at": "2026-11-28T21:47:27.284Z"
+      "discovered_at": "2026-11-29T21:48:22.861Z"
     },
     {
-      "id": "trend_1795902447283_u63ftf",
-      "keyword": "strategy design pattern js",
-      "category": "Design Patterns",
-      "search_query": "strategy design pattern js",
+      "id": "trend_1795988902861_6cgkks",
+      "keyword": "circuit breaker design pattern in microservices in hindi",
+      "category": "System Design",
+      "search_query": "circuit breaker design pattern in microservices in hindi",
       "search_volume_indicator": "high",
       "trend_source": "youtube_search_suggest",
       "metadata": {
-        "stem": "strategy pattern clean code"
+        "stem": "circuit breaker pattern microservices"
       },
-      "discovered_at": "2026-11-28T21:47:27.283Z"
+      "discovered_at": "2026-11-29T21:48:22.861Z"
     },
     {
-      "id": "trend_1795902447283_3ky4pm",
-      "keyword": "strategy pattern c++",
-      "category": "Design Patterns",
-      "search_query": "strategy pattern c++",
-      "search_volume_indicator": "high",
-      "trend_source": "youtube_search_suggest",
-      "metadata": {
-        "stem": "strategy pattern clean code"
-      },
-      "discovered_at": "2026-11-28T21:47:27.283Z"
-    },
-    {
-      "id": "trend_1795902447283_3xypi",
+      "id": "trend_1795988902860_9i91fs",
       "keyword": "strategy pattern python",
       "category": "Design Patterns",
       "search_query": "strategy pattern python",
@@ -470,46 +422,34 @@
       "metadata": {
         "stem": "strategy pattern clean code"
       },
-      "discovered_at": "2026-11-28T21:47:27.283Z"
+      "discovered_at": "2026-11-29T21:48:22.860Z"
     },
     {
-      "id": "trend_1795902447282_6hwkb",
-      "keyword": "stack vs heap memory c++",
+      "id": "trend_1795988902860_wko0j",
+      "keyword": "circuit breaker pattern microservices spring boot",
       "category": "System Design",
-      "search_query": "stack vs heap memory c++",
+      "search_query": "circuit breaker pattern microservices spring boot",
       "search_volume_indicator": "high",
       "trend_source": "youtube_search_suggest",
       "metadata": {
-        "stem": "stack vs heap memory allocation explained"
+        "stem": "circuit breaker pattern microservices"
       },
-      "discovered_at": "2026-11-28T21:47:27.282Z"
+      "discovered_at": "2026-11-29T21:48:22.860Z"
     },
     {
-      "id": "trend_1795902447282_5ond8h",
-      "keyword": "stack vs heap memory",
+      "id": "trend_1795988902860_slpwyf",
+      "keyword": "circuit breaker pattern microservices",
       "category": "System Design",
-      "search_query": "stack vs heap memory",
+      "search_query": "circuit breaker pattern microservices",
       "search_volume_indicator": "high",
       "trend_source": "youtube_search_suggest",
       "metadata": {
-        "stem": "stack vs heap memory allocation explained"
+        "stem": "circuit breaker pattern microservices"
       },
-      "discovered_at": "2026-11-28T21:47:27.282Z"
+      "discovered_at": "2026-11-29T21:48:22.860Z"
     },
     {
-      "id": "trend_1795902447282_cf9zbo",
-      "keyword": "strategy design pattern c++",
-      "category": "Design Patterns",
-      "search_query": "strategy design pattern c++",
-      "search_volume_indicator": "high",
-      "trend_source": "youtube_search_suggest",
-      "metadata": {
-        "stem": "strategy pattern clean code"
-      },
-      "discovered_at": "2026-11-28T21:47:27.282Z"
-    },
-    {
-      "id": "trend_1795902447282_9xcjrc",
+      "id": "trend_1795988902859_sxjqei",
       "keyword": "strategy design pattern python",
       "category": "Design Patterns",
       "search_query": "strategy design pattern python",
@@ -518,22 +458,70 @@
       "metadata": {
         "stem": "strategy pattern clean code"
       },
-      "discovered_at": "2026-11-28T21:47:27.282Z"
+      "discovered_at": "2026-11-29T21:48:22.859Z"
     },
     {
-      "id": "trend_1795902447281_3io6y",
-      "keyword": "python gil explained",
-      "category": "Python",
-      "search_query": "python gil explained",
+      "id": "trend_1795988902859_xsxj4",
+      "keyword": "strategy design pattern js",
+      "category": "Design Patterns",
+      "search_query": "strategy design pattern js",
       "search_volume_indicator": "high",
       "trend_source": "youtube_search_suggest",
       "metadata": {
-        "stem": "python gil explained free threading"
+        "stem": "strategy pattern clean code"
       },
-      "discovered_at": "2026-11-28T21:47:27.281Z"
+      "discovered_at": "2026-11-29T21:48:22.859Z"
     },
     {
-      "id": "trend_1795902447281_6m4eiu",
+      "id": "trend_1795988902859_qdau7k",
+      "keyword": "strategy pattern c++",
+      "category": "Design Patterns",
+      "search_query": "strategy pattern c++",
+      "search_volume_indicator": "high",
+      "trend_source": "youtube_search_suggest",
+      "metadata": {
+        "stem": "strategy pattern clean code"
+      },
+      "discovered_at": "2026-11-29T21:48:22.859Z"
+    },
+    {
+      "id": "trend_1795988902858_2gyusn",
+      "keyword": "stack vs heap memory c++",
+      "category": "System Design",
+      "search_query": "stack vs heap memory c++",
+      "search_volume_indicator": "high",
+      "trend_source": "youtube_search_suggest",
+      "metadata": {
+        "stem": "stack vs heap memory allocation explained"
+      },
+      "discovered_at": "2026-11-29T21:48:22.858Z"
+    },
+    {
+      "id": "trend_1795988902858_y80zxg",
+      "keyword": "stack vs heap memory",
+      "category": "System Design",
+      "search_query": "stack vs heap memory",
+      "search_volume_indicator": "high",
+      "trend_source": "youtube_search_suggest",
+      "metadata": {
+        "stem": "stack vs heap memory allocation explained"
+      },
+      "discovered_at": "2026-11-29T21:48:22.858Z"
+    },
+    {
+      "id": "trend_1795988902858_6sx0dl",
+      "keyword": "strategy design pattern c++",
+      "category": "Design Patterns",
+      "search_query": "strategy design pattern c++",
+      "search_volume_indicator": "high",
+      "trend_source": "youtube_search_suggest",
+      "metadata": {
+        "stem": "strategy pattern clean code"
+      },
+      "discovered_at": "2026-11-29T21:48:22.858Z"
+    },
+    {
+      "id": "trend_1795988902857_1lgfqx",
       "keyword": "python threading explained",
       "category": "Python",
       "search_query": "python threading explained",
@@ -542,10 +530,10 @@
       "metadata": {
         "stem": "python gil explained free threading"
       },
-      "discovered_at": "2026-11-28T21:47:27.281Z"
+      "discovered_at": "2026-11-29T21:48:22.857Z"
     },
     {
-      "id": "trend_1795902447281_tukdpy",
+      "id": "trend_1795988902857_0j3yn",
       "keyword": "stack vs heap memory allocation",
       "category": "System Design",
       "search_query": "stack vs heap memory allocation",
@@ -554,10 +542,10 @@
       "metadata": {
         "stem": "stack vs heap memory allocation explained"
       },
-      "discovered_at": "2026-11-28T21:47:27.281Z"
+      "discovered_at": "2026-11-29T21:48:22.857Z"
     },
     {
-      "id": "trend_1795902447280_e05wst",
+      "id": "trend_1795988902856_fng6h",
       "keyword": "linus torvalds git",
       "category": "CS Lore",
       "search_query": "linus torvalds git",
@@ -566,10 +554,10 @@
       "metadata": {
         "stem": "linus torvalds git architecture story"
       },
-      "discovered_at": "2026-11-28T21:47:27.280Z"
+      "discovered_at": "2026-11-29T21:48:22.856Z"
     },
     {
-      "id": "trend_1795902447280_kr144u",
+      "id": "trend_1795988902856_gnvlt",
       "keyword": "linus torvalds git google",
       "category": "CS Lore",
       "search_query": "linus torvalds git google",
@@ -578,22 +566,22 @@
       "metadata": {
         "stem": "linus torvalds git architecture story"
       },
-      "discovered_at": "2026-11-28T21:47:27.280Z"
+      "discovered_at": "2026-11-29T21:48:22.856Z"
     },
     {
-      "id": "trend_1795902447279_ybq3h",
-      "keyword": "b tree in indexing",
-      "category": "System Design",
-      "search_query": "b tree in indexing",
+      "id": "trend_1795988902856_c3r2z",
+      "keyword": "python gil explained",
+      "category": "Python",
+      "search_query": "python gil explained",
       "search_volume_indicator": "high",
       "trend_source": "youtube_search_suggest",
       "metadata": {
-        "stem": "b-tree vs lsm tree database indexing"
+        "stem": "python gil explained free threading"
       },
-      "discovered_at": "2026-11-28T21:47:27.279Z"
+      "discovered_at": "2026-11-29T21:48:22.856Z"
     },
     {
-      "id": "trend_1795902447279_zar6e",
+      "id": "trend_1795988902855_qm1ob",
       "keyword": "bloom filter redis",
       "category": "System Design",
       "search_query": "bloom filter redis",
@@ -602,10 +590,10 @@
       "metadata": {
         "stem": "bloom filter redis system design"
       },
-      "discovered_at": "2026-11-28T21:47:27.279Z"
+      "discovered_at": "2026-11-29T21:48:22.855Z"
     },
     {
-      "id": "trend_1795902447279_tko7y",
+      "id": "trend_1795988902855_z45tq1",
       "keyword": "brendan eich javascript",
       "category": "CS Lore",
       "search_query": "brendan eich javascript",
@@ -614,10 +602,10 @@
       "metadata": {
         "stem": "brendan eich javascript in 10 days lore"
       },
-      "discovered_at": "2026-11-28T21:47:27.279Z"
+      "discovered_at": "2026-11-29T21:48:22.855Z"
     },
     {
-      "id": "trend_1795902447278_v2gg8l",
+      "id": "trend_1795988902854_uggw7o",
       "keyword": "lsm tree vs b tree",
       "category": "System Design",
       "search_query": "lsm tree vs b tree",
@@ -626,10 +614,22 @@
       "metadata": {
         "stem": "b-tree vs lsm tree database indexing"
       },
-      "discovered_at": "2026-11-28T21:47:27.278Z"
+      "discovered_at": "2026-11-29T21:48:22.854Z"
     },
     {
-      "id": "trend_1795902447277_nbu1gh",
+      "id": "trend_1795988902854_njco5dd",
+      "keyword": "b tree in indexing",
+      "category": "System Design",
+      "search_query": "b tree in indexing",
+      "search_volume_indicator": "high",
+      "trend_source": "youtube_search_suggest",
+      "metadata": {
+        "stem": "b-tree vs lsm tree database indexing"
+      },
+      "discovered_at": "2026-11-29T21:48:22.854Z"
+    },
+    {
+      "id": "trend_1795988902853_4ei7p",
       "keyword": "quick sort vs merge sort",
       "category": "DSA",
       "search_query": "quick sort vs merge sort",
@@ -638,7 +638,19 @@
       "metadata": {
         "stem": "why quicksort is faster than mergesort"
       },
-      "discovered_at": "2026-11-28T21:47:27.277Z"
+      "discovered_at": "2026-11-29T21:48:22.853Z"
+    },
+    {
+      "id": "trend_1795988902852_uvmam9",
+      "keyword": "how hash tables work",
+      "category": "DSA",
+      "search_query": "how hash tables work",
+      "search_volume_indicator": "high",
+      "trend_source": "youtube_search_suggest",
+      "metadata": {
+        "stem": "how hash tables work under the hood"
+      },
+      "discovered_at": "2026-11-29T21:48:22.852Z"
     }
   ]
 }

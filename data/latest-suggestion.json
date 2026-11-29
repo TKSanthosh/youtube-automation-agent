@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-28T21:47:34.534Z",
+  "updated_at": "2026-11-29T21:48:29.902Z",
   "has_suggestion": true,
   "suggestion": {
-    "id": "sugg_1795902454528_s8uxg",
+    "id": "sugg_1795988909895_b66wb",
     "topic": "Heartbleed Explained: The Missing Bounds Check That Leaked the Internet",
     "category": "CS Lore",
     "target_length": "short",
@@ -18,7 +18,7 @@
     "trend_score": 99,
     "priority_score": 99,
     "status": "pending",
-    "created_at": "2026-11-28T21:47:34.528Z",
+    "created_at": "2026-11-29T21:48:29.895Z",
     "used_at": null
   }
 }
