@@ -1,183 +1,24 @@
 {
-  "updated_at": "2026-11-29T21:48:29.902Z",
-  "total_suggestions": 9,
+  "updated_at": "2026-12-01T04:45:58.736Z",
+  "total_suggestions": 1,
   "suggestions": [
     {
-      "id": "sugg_1795988909895_b66wb",
-      "topic": "Heartbleed Explained: The Missing Bounds Check That Leaked the Internet",
-      "category": "CS Lore",
+      "id": "sugg_1796100358732_xg4y8n",
+      "topic": "...",
+      "category": "...",
       "target_length": "short",
-      "rationale": "Anatomy of the OpenSSL vulnerability: how an unchecked 64KB length field leaked TLS private keys across the web.",
-      "search_evidence": "heartbleed openssl vulnerability explained buffer overread",
+      "rationale": "...",
+      "search_evidence": "...",
       "educational_visuals": [
-        "Memory bounds check",
-        "Heartbeat packet topology",
-        "Hex dump inspection"
+        "...",
+        "..."
       ],
-      "hook_angle": "In 2014, a single missing if statement in OpenSSL leaked the passwords, private keys, and emails of half the internet.",
+      "hook_angle": "...",
       "channel_affinity_score": 85,
-      "trend_score": 99,
-      "priority_score": 99,
+      "trend_score": 90,
+      "priority_score": 88,
       "status": "pending",
-      "created_at": "2026-11-29T21:48:29.895Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909897_4trhsp",
-      "topic": "How Hash Tables Resolve Collisions: Separate Chaining vs Open Addressing",
-      "category": "DSA",
-      "target_length": "short",
-      "rationale": "Core DSA interview question with massive developer interest; visual mental model of bucket arrays and linked lists.",
-      "search_evidence": "hash table collision resolution separate chaining vs open addressing",
-      "educational_visuals": [
-        "Trees and graphs",
-        "Data-flow diagrams",
-        "Code execution visualization"
-      ],
-      "hook_angle": "What happens when two different keys hash to the exact same memory bucket?",
-      "channel_affinity_score": 85,
-      "trend_score": 98,
-      "priority_score": 98,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.897Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909896_fyk3ws",
-      "topic": "Fast Inverse Square Root: The 0x5f3759df Hack That Built 3D Gaming",
-      "category": "CS Lore",
-      "target_length": "short",
-      "rationale": "Inside John Carmack and Quake III's legendary floating-point bit manipulation hack that computed 1/sqrt(x) 4x faster.",
-      "search_evidence": "fast inverse square root quake 0x5f3759df hack explained",
-      "educational_visuals": [
-        "IEEE 754 float bit shifts",
-        "Newton-Raphson tangent line",
-        "Quake vector lighting"
-      ],
-      "hook_angle": "In 1999, Quake 3 shocked the gaming world with lightning-fast 3D graphics using an impossible magic constant.",
-      "channel_affinity_score": 85,
-      "trend_score": 98,
-      "priority_score": 98,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.896Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909898_itmmb2",
-      "topic": "Brendan Eich Created JavaScript in 10 Days: The Lore & The Bugs",
-      "category": "CS Lore",
-      "target_length": "short",
-      "rationale": "Fireship-style programming lore explaining why JS has quirky behaviors like typeof null === 'object'.",
-      "search_evidence": "brendan eich javascript 10 days history quirks",
-      "educational_visuals": [
-        "Timelines",
-        "Code execution visualization"
-      ],
-      "hook_angle": "In May 1995, one engineer created the language running the entire internet in just 10 days.",
-      "channel_affinity_score": 85,
-      "trend_score": 97,
-      "priority_score": 97,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.898Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909897_fwifrj",
-      "topic": "The Therac-25 Tragedy: The Deadliest Race Condition in Software History",
-      "category": "CS Lore",
-      "target_length": "short",
-      "rationale": "Microsecond timing flaw where an unsynchronized 8-bit counter overflowed, dispensing fatal radiation doses.",
-      "search_evidence": "therac 25 race condition bug software engineering ethics",
-      "educational_visuals": [
-        "Thread interleaving race diagram",
-        "Hardware interlock bypass",
-        "Console command state machine"
-      ],
-      "hook_angle": "In 1986, six cancer patients were killed not by hardware failure, but by a software race condition that occurred in less than 8 seconds.",
-      "channel_affinity_score": 85,
-      "trend_score": 97,
-      "priority_score": 97,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.897Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909897_z34d7",
-      "topic": "Why Quicksort Beats Mergesort in Practice: CPU L1/L2 Cache Lines",
-      "category": "DSA",
-      "target_length": "short",
-      "rationale": "Classic Big-O paradox: both are O(N log N), but Quicksort is 3x faster due to hardware cache locality.",
-      "search_evidence": "why quicksort is faster than mergesort cache locality",
-      "educational_visuals": [
-        "Animated system flows",
-        "Architecture diagrams",
-        "Comparisons"
-      ],
-      "hook_angle": "On paper, Mergesort and Quicksort have the exact same time complexity. So why is Quicksort 3 times faster?",
-      "channel_affinity_score": 85,
-      "trend_score": 96,
-      "priority_score": 96,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.897Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909899_wlr6h4",
-      "topic": "Memory Management: Stack vs Heap Allocation & Pointer Dereferencing",
-      "category": "System Design",
-      "target_length": "short",
-      "rationale": "Fundamental computer science concept explaining stack frames, heap pointers, and memory leaks.",
-      "search_evidence": "stack vs heap memory allocation computer science",
-      "educational_visuals": [
-        "State transitions",
-        "Animated system flows",
-        "Code execution visualization"
-      ],
-      "hook_angle": "Every variable you declare lives in one of two memory realms: the blazing-fast Stack or the dynamic Heap.",
-      "channel_affinity_score": 85,
-      "trend_score": 95,
-      "priority_score": 95,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.899Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909898_hbcv39",
-      "topic": "Tony Hoare's Billion Dollar Mistake: Why Null Pointers Exist",
-      "category": "CS Lore",
-      "target_length": "short",
-      "rationale": "The origin story of null references in 1965 ALGOL W and why modern languages like Rust and Swift eliminated them.",
-      "search_evidence": "tony hoare billion dollar mistake null pointer history",
-      "educational_visuals": [
-        "Architecture diagrams",
-        "Code execution visualization"
-      ],
-      "hook_angle": "In 1965, a computer scientist made a single design choice that has cost the software industry over a billion dollars in crashes.",
-      "channel_affinity_score": 85,
-      "trend_score": 95,
-      "priority_score": 95,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.898Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1795988909899_csd00a",
-      "topic": "Observer Pattern vs Pub-Sub: The Critical Event-Driven Difference",
-      "category": "Design Patterns",
-      "target_length": "short",
-      "rationale": "ByteByteGo-style architecture comparison: tight coupling vs message broker decoupling.",
-      "search_evidence": "observer pattern vs publish subscribe pattern system design",
-      "educational_visuals": [
-        "Architecture diagrams",
-        "Data-flow diagrams",
-        "Comparisons"
-      ],
-      "hook_angle": "Junior developers think Observer and Pub-Sub are identical. Senior engineers know the event broker changes everything.",
-      "channel_affinity_score": 85,
-      "trend_score": 94,
-      "priority_score": 94,
-      "status": "pending",
-      "created_at": "2026-11-29T21:48:29.899Z",
+      "created_at": "2026-12-01T04:45:58.732Z",
       "used_at": null
     }
   ]

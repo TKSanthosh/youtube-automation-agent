@@ -1,11 +1,11 @@
 {
   "iterationNumber": 1,
-  "videoId": "3D5sKISVO9I",
-  "title": "[GO CONCURRENCY #5] Go Garbage Collector: Tricolor Mark & Sweep Explained",
+  "videoId": "OS9rTfKbtGQ",
+  "title": "[JAVASCRIPT V8 #1] V8 Event Loop: Call Stack, Microtasks & Macrotasks Explained",
   "category": "tech",
   "targetLength": "short",
   "metricsAnalyzed": {
-    "analyzedAt": "2026-11-29T21:51:24.266Z",
+    "analyzedAt": "2026-12-01T04:49:36.178Z",
     "videoDurationSeconds": null,
     "totalScenes": null
   },
@@ -24,5 +24,5 @@
   },
   "qualityScore": 8.2,
   "appliedToNext": false,
-  "id": "enh_1795989084266_ie44us"
+  "id": "enh_1796100576178_55gpbj"
 }
