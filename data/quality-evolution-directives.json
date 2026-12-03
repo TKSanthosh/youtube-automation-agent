@@ -1,11 +1,11 @@
 {
   "iterationNumber": 1,
-  "videoId": "As-XzeZWww4",
-  "title": "[JAVASCRIPT V8 #2] V8 Hidden Classes & Inline Caching: Why Object Shapes Matter",
+  "videoId": "0j_XjlYlZzE",
+  "title": "[JAVASCRIPT V8 #3] Node.js Memory Leaks: Closures, Global Maps & Timers",
   "category": "tech",
   "targetLength": "short",
   "metricsAnalyzed": {
-    "analyzedAt": "2026-12-02T12:35:02.234Z",
+    "analyzedAt": "2026-12-03T16:44:49.559Z",
     "videoDurationSeconds": null,
     "totalScenes": null
   },
@@ -24,5 +24,5 @@
   },
   "qualityScore": 8.2,
   "appliedToNext": false,
-  "id": "enh_1796214902235_7uadif"
+  "id": "enh_1796316289559_p2t2gc"
 }

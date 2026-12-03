@@ -1,6 +1,6 @@
 {
   "active_series_id": "javascript_v8",
-  "current_episode": 3,
+  "current_episode": 4,
   "total_episodes": 5,
   "history": [
     {
@@ -62,6 +62,11 @@
       "seriesId": "javascript_v8",
       "episode": 3,
       "timestamp": "2026-12-02T12:35:02.237Z"
+    },
+    {
+      "seriesId": "javascript_v8",
+      "episode": 4,
+      "timestamp": "2026-12-03T16:44:49.560Z"
     }
   ]
 }
