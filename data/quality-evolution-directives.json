@@ -1,11 +1,11 @@
 {
   "iterationNumber": 1,
-  "videoId": "0j_XjlYlZzE",
-  "title": "[JAVASCRIPT V8 #3] Node.js Memory Leaks: Closures, Global Maps & Timers",
+  "videoId": "pV-U2eo9Q_0",
+  "title": "[JAVASCRIPT V8 #4] V8 TurboFan JIT: Bytecode to Raw Machine Code",
   "category": "tech",
   "targetLength": "short",
   "metricsAnalyzed": {
-    "analyzedAt": "2026-12-03T16:44:49.559Z",
+    "analyzedAt": "2026-12-04T22:06:19.260Z",
     "videoDurationSeconds": null,
     "totalScenes": null
   },
@@ -24,5 +24,5 @@
   },
   "qualityScore": 8.2,
   "appliedToNext": false,
-  "id": "enh_1796316289559_p2t2gc"
+  "id": "enh_1796421979260_fz6ecr"
 }
