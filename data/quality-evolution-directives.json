@@ -1,11 +1,11 @@
 {
   "iterationNumber": 1,
-  "videoId": "pV-U2eo9Q_0",
-  "title": "[JAVASCRIPT V8 #4] V8 TurboFan JIT: Bytecode to Raw Machine Code",
+  "videoId": "OXKU0a0jOKM",
+  "title": "[JAVASCRIPT V8 #5] WeakMap vs Map: V8 Ephemerons & Automatic Garbage Collection",
   "category": "tech",
   "targetLength": "short",
   "metricsAnalyzed": {
-    "analyzedAt": "2026-12-04T22:06:19.260Z",
+    "analyzedAt": "2026-12-05T22:00:15.778Z",
     "videoDurationSeconds": null,
     "totalScenes": null
   },
@@ -24,5 +24,5 @@
   },
   "qualityScore": 8.2,
   "appliedToNext": false,
-  "id": "enh_1796421979260_fz6ecr"
+  "id": "enh_1796508015778_tz5d9f"
 }
