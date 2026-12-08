@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T21:55:38.884Z",
+  "updated_at": "2026-12-08T03:35:31.903Z",
   "total_suggestions": 9,
   "suggestions": [
     {
-      "id": "sugg_1796594138851_jqpx7o",
+      "id": "sugg_1796700931897_ucmnbo",
       "topic": "Heartbleed Explained: The Missing Bounds Check That Leaked the Internet",
       "category": "CS Lore",
       "target_length": "short",
@@ -19,11 +19,11 @@
       "trend_score": 99,
       "priority_score": 99,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.851Z",
+      "created_at": "2026-12-08T03:35:31.897Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138876_rpoxf",
+      "id": "sugg_1796700931899_1oro7",
       "topic": "How Hash Tables Resolve Collisions: Separate Chaining vs Open Addressing",
       "category": "DSA",
       "target_length": "short",
@@ -39,11 +39,11 @@
       "trend_score": 98,
       "priority_score": 98,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.876Z",
+      "created_at": "2026-12-08T03:35:31.899Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138874_564xu4",
+      "id": "sugg_1796700931898_smp2gh",
       "topic": "Fast Inverse Square Root: The 0x5f3759df Hack That Built 3D Gaming",
       "category": "CS Lore",
       "target_length": "short",
@@ -59,11 +59,11 @@
       "trend_score": 98,
       "priority_score": 98,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.874Z",
+      "created_at": "2026-12-08T03:35:31.898Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138878_yl5ius",
+      "id": "sugg_1796700931899_f194zo",
       "topic": "Brendan Eich Created JavaScript in 10 Days: The Lore & The Bugs",
       "category": "CS Lore",
       "target_length": "short",
@@ -78,11 +78,11 @@
       "trend_score": 97,
       "priority_score": 97,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.878Z",
+      "created_at": "2026-12-08T03:35:31.899Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138876_bllge",
+      "id": "sugg_1796700931898_t7g8zn",
       "topic": "The Therac-25 Tragedy: The Deadliest Race Condition in Software History",
       "category": "CS Lore",
       "target_length": "short",
@@ -98,11 +98,11 @@
       "trend_score": 97,
       "priority_score": 97,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.876Z",
+      "created_at": "2026-12-08T03:35:31.898Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138877_hwlvy2",
+      "id": "sugg_1796700931899_v1go0t",
       "topic": "Why Quicksort Beats Mergesort in Practice: CPU L1/L2 Cache Lines",
       "category": "DSA",
       "target_length": "short",
@@ -118,11 +118,11 @@
       "trend_score": 96,
       "priority_score": 96,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.877Z",
+      "created_at": "2026-12-08T03:35:31.899Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138881_8nw2nu",
+      "id": "sugg_1796700931900_7wbhtp",
       "topic": "Memory Management: Stack vs Heap Allocation & Pointer Dereferencing",
       "category": "System Design",
       "target_length": "short",
@@ -138,11 +138,11 @@
       "trend_score": 95,
       "priority_score": 95,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.881Z",
+      "created_at": "2026-12-08T03:35:31.900Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138879_0xg4tc",
+      "id": "sugg_1796700931899_1w4ke",
       "topic": "Tony Hoare's Billion Dollar Mistake: Why Null Pointers Exist",
       "category": "CS Lore",
       "target_length": "short",
@@ -157,11 +157,11 @@
       "trend_score": 95,
       "priority_score": 95,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.879Z",
+      "created_at": "2026-12-08T03:35:31.899Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796594138880_364gxl",
+      "id": "sugg_1796700931900_44ydpr",
       "topic": "Observer Pattern vs Pub-Sub: The Critical Event-Driven Difference",
       "category": "Design Patterns",
       "target_length": "short",
@@ -177,7 +177,7 @@
       "trend_score": 94,
       "priority_score": 94,
       "status": "pending",
-      "created_at": "2026-12-06T21:55:38.880Z",
+      "created_at": "2026-12-08T03:35:31.900Z",
       "used_at": null
     }
   ]

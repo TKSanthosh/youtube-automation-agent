@@ -1,11 +1,11 @@
 {
   "iterationNumber": 1,
-  "videoId": "uBlCyTPyFKk",
-  "title": "[JAVA JVM #1] JVM Memory Model: Stack vs Heap & Escape Analysis Secrets",
+  "videoId": "nXNKiDKRbXA",
+  "title": "[JAVA JVM #2] ZGC vs G1: How the JVM Conquered Garbage Collection Pauses",
   "category": "tech",
   "targetLength": "short",
   "metricsAnalyzed": {
-    "analyzedAt": "2026-12-06T21:58:43.131Z",
+    "analyzedAt": "2026-12-08T03:38:55.216Z",
     "videoDurationSeconds": null,
     "totalScenes": null
   },
@@ -24,5 +24,5 @@
   },
   "qualityScore": 8.2,
   "appliedToNext": false,
-  "id": "enh_1796594323131_0l062"
+  "id": "enh_1796701135216_i3ily"
 }
