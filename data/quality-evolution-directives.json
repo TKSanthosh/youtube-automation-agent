@@ -1,11 +1,11 @@
 {
   "iterationNumber": 1,
-  "videoId": "6_fBpZD5aVM",
-  "title": "[JAVA JVM #3] Java Virtual Threads: 1,000,000 Lightweight Threads on 1 Core",
+  "videoId": "lW1vfOOmOYY",
+  "title": "[JAVA JVM #4] ClassLoader Hierarchy & Metaspace OutOfMemoryError",
   "category": "tech",
   "targetLength": "short",
   "metricsAnalyzed": {
-    "analyzedAt": "2026-12-09T00:51:45.266Z",
+    "analyzedAt": "2026-12-10T05:09:01.201Z",
     "videoDurationSeconds": null,
     "totalScenes": null
   },
@@ -24,5 +24,5 @@
   },
   "qualityScore": 8.2,
   "appliedToNext": false,
-  "id": "enh_1796777505266_uheac9"
+  "id": "enh_1796879341201_e6j30s"
 }

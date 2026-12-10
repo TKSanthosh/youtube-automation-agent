@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T00:48:23.976Z",
+  "updated_at": "2026-12-10T05:05:55.517Z",
   "total_suggestions": 9,
   "suggestions": [
     {
-      "id": "sugg_1796777303969_utjorn",
+      "id": "sugg_1796879155510_ohmk4d",
       "topic": "Heartbleed Explained: The Missing Bounds Check That Leaked the Internet",
       "category": "CS Lore",
       "target_length": "short",
@@ -19,11 +19,11 @@
       "trend_score": 99,
       "priority_score": 99,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.969Z",
+      "created_at": "2026-12-10T05:05:55.510Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796777303972_sw4q3",
+      "id": "sugg_1796879155513_t749vl",
       "topic": "How Hash Tables Resolve Collisions: Separate Chaining vs Open Addressing",
       "category": "DSA",
       "target_length": "short",
@@ -39,11 +39,11 @@
       "trend_score": 98,
       "priority_score": 98,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.972Z",
+      "created_at": "2026-12-10T05:05:55.513Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796777303971_1cky8m",
+      "id": "sugg_1796879155512_ux34tj",
       "topic": "Fast Inverse Square Root: The 0x5f3759df Hack That Built 3D Gaming",
       "category": "CS Lore",
       "target_length": "short",
@@ -59,11 +59,11 @@
       "trend_score": 98,
       "priority_score": 98,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.971Z",
+      "created_at": "2026-12-10T05:05:55.512Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796777303972_pvzg4",
+      "id": "sugg_1796879155514_k69imi",
       "topic": "Brendan Eich Created JavaScript in 10 Days: The Lore & The Bugs",
       "category": "CS Lore",
       "target_length": "short",
@@ -78,11 +78,11 @@
       "trend_score": 97,
       "priority_score": 97,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.972Z",
+      "created_at": "2026-12-10T05:05:55.514Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796777303971_9kp59m",
+      "id": "sugg_1796879155513_nfdnb",
       "topic": "The Therac-25 Tragedy: The Deadliest Race Condition in Software History",
       "category": "CS Lore",
       "target_length": "short",
@@ -98,11 +98,11 @@
       "trend_score": 97,
       "priority_score": 97,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.971Z",
+      "created_at": "2026-12-10T05:05:55.513Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796777303972_py5jsn",
+      "id": "sugg_1796879155514_pp4g7",
       "topic": "Why Quicksort Beats Mergesort in Practice: CPU L1/L2 Cache Lines",
       "category": "DSA",
       "target_length": "short",
@@ -118,30 +118,11 @@
       "trend_score": 96,
       "priority_score": 96,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.972Z",
+      "created_at": "2026-12-10T05:05:55.514Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796777303973_7f2k1m",
-      "topic": "Tony Hoare's Billion Dollar Mistake: Why Null Pointers Exist",
-      "category": "CS Lore",
-      "target_length": "short",
-      "rationale": "The origin story of null references in 1965 ALGOL W and why modern languages like Rust and Swift eliminated them.",
-      "search_evidence": "tony hoare billion dollar mistake null pointer history",
-      "educational_visuals": [
-        "Architecture diagrams",
-        "Code execution visualization"
-      ],
-      "hook_angle": "In 1965, a computer scientist made a single design choice that has cost the software industry over a billion dollars in crashes.",
-      "channel_affinity_score": 85,
-      "trend_score": 95,
-      "priority_score": 95,
-      "status": "pending",
-      "created_at": "2026-12-09T00:48:23.973Z",
-      "used_at": null
-    },
-    {
-      "id": "sugg_1796777303973_6elqdd",
+      "id": "sugg_1796879155515_aemur",
       "topic": "Memory Management: Stack vs Heap Allocation & Pointer Dereferencing",
       "category": "System Design",
       "target_length": "short",
@@ -157,11 +138,30 @@
       "trend_score": 95,
       "priority_score": 95,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.973Z",
+      "created_at": "2026-12-10T05:05:55.515Z",
       "used_at": null
     },
     {
-      "id": "sugg_1796777303973_pchwpl",
+      "id": "sugg_1796879155514_f57qfp",
+      "topic": "Tony Hoare's Billion Dollar Mistake: Why Null Pointers Exist",
+      "category": "CS Lore",
+      "target_length": "short",
+      "rationale": "The origin story of null references in 1965 ALGOL W and why modern languages like Rust and Swift eliminated them.",
+      "search_evidence": "tony hoare billion dollar mistake null pointer history",
+      "educational_visuals": [
+        "Architecture diagrams",
+        "Code execution visualization"
+      ],
+      "hook_angle": "In 1965, a computer scientist made a single design choice that has cost the software industry over a billion dollars in crashes.",
+      "channel_affinity_score": 85,
+      "trend_score": 95,
+      "priority_score": 95,
+      "status": "pending",
+      "created_at": "2026-12-10T05:05:55.514Z",
+      "used_at": null
+    },
+    {
+      "id": "sugg_1796879155515_gncfka",
       "topic": "Observer Pattern vs Pub-Sub: The Critical Event-Driven Difference",
       "category": "Design Patterns",
       "target_length": "short",
@@ -177,7 +177,7 @@
       "trend_score": 94,
       "priority_score": 94,
       "status": "pending",
-      "created_at": "2026-12-09T00:48:23.973Z",
+      "created_at": "2026-12-10T05:05:55.515Z",
       "used_at": null
     }
   ]
